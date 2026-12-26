@@ -1,0 +1,19 @@
+# MenoBrief
+> Free tool to organise menopause and perimenopause symptoms into a structured clinical briefing PDF for doctor appointments. Data stays local in the browser; no account required.
+
+MenoBrief is a client-only web tool. Users select symptoms, optionally add personal and menstrual history, medication, medical history and daily-life impact, then generate a PDF briefing to discuss with a qualified healthcare professional. No data is sent to any server or AI service.
+
+## Main pages
+- [MenoBrief](https://menobrief.pages.dev/): Homepage and four-step briefing tool
+- [FAQ](https://menobrief.pages.dev/faq): Common questions about MenoBrief, privacy and use
+- [Privacy](https://menobrief.pages.dev/privacy): How data is handled
+- [Menopause appointment guide](https://menobrief.pages.dev/menopause-appointment-guide): Guide to preparing for a menopause appointment
+- [Perimenopause symptoms guide](https://menobrief.pages.dev/perimenopause-symptoms-guide): Guide to perimenopause symptoms
+- [Understanding STRAW+10](https://menobrief.pages.dev/understanding-straw-10): Explainer on menopause staging
+
+## Key facts
+- Price: Free
+- Account required: No
+- Data storage: Browser memory only; cleared on refresh or close
+- PDF generation: Local in the browser
+- External requests: None
